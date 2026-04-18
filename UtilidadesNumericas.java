@@ -4,7 +4,6 @@ import java.util.stream.Collectors;
 public class UtilidadesNumericas {
     public static ArrayList<Integer> multiplicador(ArrayList<Integer> lista, int factor) {
         lista.replaceAll(n -> factorial(n));
-
         return lista;
     }
 
